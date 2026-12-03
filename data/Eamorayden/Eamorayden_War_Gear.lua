@@ -120,7 +120,7 @@ function init_gear_sets()
 	sets.precast.WS["Ukko's Fury"] =  {ammo="Yetshila +1",
 		head="Boii Mask +2",neck="War. Beads +1",ear1="Schere Earring",ear2="Boii Earring +1",
 		body="Sakpata's Plate",hands="Boii Mufflers +3",ring1="Niqmaddu Ring",ring2="Cornelia's Ring",
-		back=gear.critrate_jse_back,waist="Sailfi Belt +1",legs="Nyame Flanchard",feet="Boii Calligae +2"}
+		back=gear.critrate_jse_back,waist="Sailfi Belt +1",legs="Nyame Flanchard",feet="Boii Calligae +3"}
 
 	sets.precast.WS["Ukko's Fury"].PDL=set_combine(sets.precast.WS["Ukko's Fury"], {hands="Sakpata's Gauntlets",legs="Boii Cuisses +3",ring2="Sroda Ring"})
     sets.precast.WS['Ruinator'] = set_combine(sets.precast.WS, {})
@@ -138,9 +138,9 @@ function init_gear_sets()
 		back="Null Shawl",waist="Reiki Yotai",legs="Pumm. Cuisses +4",feet="Pumm. Calligae +4"}
 
 	sets.precast.WS["Fast Blade"]=set_combine(sets.precast.WS["Burning Blade"],{})
-	sets.precast.WS["Impulse Drive"] =set_combine(sets.precast.WS, {ammo="Yetshila +1",back=gear.critrate_jse_back,ear2="Boii Earring +1",ring1="Niqmaddu Ring",legs="Boii Cuisses +3",feet="Boii Calligae +2",body="Hjarrandi Breast."})
+	sets.precast.WS["Impulse Drive"] =set_combine(sets.precast.WS, {ammo="Yetshila +1",back=gear.critrate_jse_back,ear2="Boii Earring +1",ring1="Niqmaddu Ring",legs="Boii Cuisses +3",feet="Boii Calligae +3",body="Hjarrandi Breast."})
 	sets.precast.WS["Impulse Drive"].PDL=set_combine(sets.precast.WS["Impulse Drive"],{ring1="Sroda Ring",body="Sakpata's Plate"})
-	sets.precast.WS["Stardiver"] = set_combine(sets.precast.WS, {head="Boii Mask +2",ear2="Boii Earring +1",ammo="Yetshila +1",back=gear.critrate_jse_back,neck="Fotia Gorget",waist="Fotia Belt",legs="Boii Cuisses +3",feet="Boii Calligae +2",body="Hjarrandi Breast."})
+	sets.precast.WS["Stardiver"] = set_combine(sets.precast.WS, {head="Boii Mask +2",ear2="Boii Earring +1",ammo="Yetshila +1",back=gear.critrate_jse_back,neck="Fotia Gorget",waist="Fotia Belt",legs="Boii Cuisses +3",feet="Boii Calligae +3",body="Hjarrandi Breast."})
 	sets.precast.WS["Stardiver"].PDL=set_combine(sets.precast.WS["Stardiver"],{ring1="Sroda Ring",body="Sakpata's Plate"})
 
 	sets.precast.WS["Requiescat"] ={ammo="Coiste Bodhar",
@@ -188,12 +188,12 @@ function init_gear_sets()
 	sets.AccMaxTP = {ear1="Cessance Earring",ear2="Boii Earring +1"}
 	
 	--Specialty WS set overwrites.
-	sets.AccWSMightyCharge = {ammo="Yetshila +1",feet="Boii Calligae +2"}
-	sets.AccWSCharge = {ammo="Yetshila +1",feet="Boii Calligae +2"}
-	sets.AccWSMightyCharge = {ammo="Yetshila +1",feet="Boii Calligae +2"}
-	sets.WSMightyCharge = {ammo="Yetshila +1",feet="Boii Calligae +2"}
-	sets.WSCharge = {ammo="Yetshila +1",feet="Boii Calligae +2"}
-	sets.WSMighty = {ammo="Yetshila +1",feet="Boii Calligae +2"}
+	sets.AccWSMightyCharge = {ammo="Yetshila +1",feet="Boii Calligae +3"}
+	sets.AccWSCharge = {ammo="Yetshila +1",feet="Boii Calligae +3"}
+	sets.AccWSMightyCharge = {ammo="Yetshila +1",feet="Boii Calligae +3"}
+	sets.WSMightyCharge = {ammo="Yetshila +1",feet="Boii Calligae +3"}
+	sets.WSCharge = {ammo="Yetshila +1",feet="Boii Calligae +3"}
+	sets.WSMighty = {ammo="Yetshila +1",feet="Boii Calligae +3"}
 	-- Idle sets
 	sets.idle = {ammo="Staunch Tathlum +1",
 		head="Null Masque",neck="Warder's Charm +1",ear1="Eabani Earring",ear2="Night Earring",
