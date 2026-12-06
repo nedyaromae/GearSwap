@@ -51,7 +51,7 @@ function init_gear_sets()
 	sets.precast.JA['Provoke'] = set_combine(sets.Enmity,{})
 
 	sets.precast.JA['Jump']={ammo="Coiste Bodhar",
-		head="Boii mask +2",neck="War. Beads +1",ear1="Schere Earring",ear2="Boii Earring +1",
+		head="Boii Mask +3",neck="War. Beads +1",ear1="Schere Earring",ear2="Boii Earring +1",
 		body="Boii Lorica +3",hands="Crusher Gauntlets",ring1=gear.left_moonlight,ring2=gear.right_moonlight,
 		back=gear.da_jse_back,waist="Ioskeha Belt +1",legs="Pumm. Cuisses +4",feet="Ostro Greaves"}
 	sets.precast.JA['High Jump']=set_combine(sets.precast.JA['Jump'],{})
@@ -118,7 +118,7 @@ function init_gear_sets()
 		back=gear.wsd_jse_back,waist="Fotia Belt",legs="Boii Cuisses +3",feet="Sakpata's Leggings"} 
 
 	sets.precast.WS["Ukko's Fury"] =  {ammo="Yetshila +1",
-		head="Boii Mask +2",neck="War. Beads +1",ear1="Schere Earring",ear2="Boii Earring +1",
+		head="Boii Mask +3",neck="War. Beads +1",ear1="Schere Earring",ear2="Boii Earring +1",
 		body="Sakpata's Plate",hands="Boii Mufflers +3",ring1="Niqmaddu Ring",ring2="Cornelia's Ring",
 		back=gear.critrate_jse_back,waist="Sailfi Belt +1",legs="Nyame Flanchard",feet="Boii Calligae +3"}
 
@@ -140,7 +140,7 @@ function init_gear_sets()
 	sets.precast.WS["Fast Blade"]=set_combine(sets.precast.WS["Burning Blade"],{})
 	sets.precast.WS["Impulse Drive"] =set_combine(sets.precast.WS, {ammo="Yetshila +1",back=gear.critrate_jse_back,ear2="Boii Earring +1",ring1="Niqmaddu Ring",legs="Boii Cuisses +3",feet="Boii Calligae +3",body="Hjarrandi Breast."})
 	sets.precast.WS["Impulse Drive"].PDL=set_combine(sets.precast.WS["Impulse Drive"],{ring1="Sroda Ring",body="Sakpata's Plate"})
-	sets.precast.WS["Stardiver"] = set_combine(sets.precast.WS, {head="Boii Mask +2",ear2="Boii Earring +1",ammo="Yetshila +1",back=gear.critrate_jse_back,neck="Fotia Gorget",waist="Fotia Belt",legs="Boii Cuisses +3",feet="Boii Calligae +3",body="Hjarrandi Breast."})
+	sets.precast.WS["Stardiver"] = set_combine(sets.precast.WS, {head="Boii Mask +3",ear2="Boii Earring +1",ammo="Yetshila +1",back=gear.critrate_jse_back,neck="Fotia Gorget",waist="Fotia Belt",legs="Boii Cuisses +3",feet="Boii Calligae +3",body="Hjarrandi Breast."})
 	sets.precast.WS["Stardiver"].PDL=set_combine(sets.precast.WS["Stardiver"],{ring1="Sroda Ring",body="Sakpata's Plate"})
 
 	sets.precast.WS["Requiescat"] ={ammo="Coiste Bodhar",
@@ -149,7 +149,7 @@ function init_gear_sets()
 		back=gear.wsd_jse_back,waist="Fotia Belt",legs="Nyame Flanchard",feet="Sakpata's Leggings"}
 	
 	sets.precast.WS["Armor Break"]={ammo="Pemphredo Tathlum",
-		head="Sakpata's Helm",neck="Null Loop",ear1="Alabaster Earring",ear2="Boii Earring +1",
+		head="Boii Lorica +3",neck="Null Loop",ear1="Alabaster Earring",ear2="Boii Earring +1",
 		body="Pumm. Lorica +4",hands="Boii Mufflers +3",ring1="Murky Ring",ring2="Metamor. Ring +1",
 		back="Null shawl",waist="Null Belt",legs="Pumm. Cuisses +4",feet="Pumm. Calligae +4"}
 
