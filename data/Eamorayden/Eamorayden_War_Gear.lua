@@ -149,7 +149,7 @@ function init_gear_sets()
 		back=gear.wsd_jse_back,waist="Fotia Belt",legs="Nyame Flanchard",feet="Sakpata's Leggings"}
 	
 	sets.precast.WS["Armor Break"]={ammo="Pemphredo Tathlum",
-		head="Boii Lorica +3",neck="Null Loop",ear1="Alabaster Earring",ear2="Boii Earring +1",
+		head="Boii Mask +3",neck="Null Loop",ear1="Alabaster Earring",ear2="Boii Earring +1",
 		body="Pumm. Lorica +4",hands="Boii Mufflers +3",ring1="Murky Ring",ring2="Metamor. Ring +1",
 		back="Null shawl",waist="Null Belt",legs="Pumm. Cuisses +4",feet="Pumm. Calligae +4"}
 
