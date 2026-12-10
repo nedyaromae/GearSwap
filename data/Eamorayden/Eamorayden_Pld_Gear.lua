@@ -181,8 +181,8 @@ function init_gear_sets()
 	sets.midcast['Blue Magic']['Jettatura'] = set_combine(sets.Enmity,{})
 
     sets.midcast.Cure= {ammo={name="Pemphredo Tathlum",priority=1},
-        head={name="Sakpata's Helm",priority=91},neck={name="Unmoving Collar +1",priority=200},ear1={name="Nourish. Earring +1",priority=4},ear2={name="Chev. Earring +1",priority=3},
-        body={name="Sakpata's Plate",priority=136},hands={name="Macabre Gauntlets +1",priority=89},ring1={name="Defending Ring",priority=7},ring2={name="Murky Ring",priority=10},
+        head={name="Sakpata's Helm",priority=91},neck={name="Unmoving Collar +1",priority=200},ear1={name="Eabani Earring",priority=40},ear2={name="Chev. Earring +1",priority=3},
+        body={name="Adamantite Armor",priority=182},hands={name="Macabre Gauntlets +1",priority=89},ring1={name="Apeile Ring +1",priority=7},ring2={name="Murky Ring",priority=10},
         back=gear.CP_jse_back,{priority=60},waist={name="Plat. Mog. Belt",priority=250},legs={name="Sworn Brais",priority=164},feet={name="Odyssean Greaves",priority=20}}
 		
     sets.midcast.Cure.SIRD = {ammo={name="Staunch Tathlum +1",priority=7},
