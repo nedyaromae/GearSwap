@@ -76,7 +76,7 @@ sets.precast.FC = {ammo="Sapience Orb",
 		
 	-- Specific weaponskill sets. 
 
-	sets.precast.WS['Raging Fists']    = set_combine(sets.precast.WS, {ear2="Moonshade Earring",legs="Nyame Flanchard"})
+	sets.precast.WS['Raging Fists']    = set_combine(sets.precast.WS, {ear2="Moonshade Earring",legs="Nyame Flanchard",body="Bhikku Cyclas +3"})
 	sets.precast.WS['Howling Fist']    = set_combine(sets.precast.WS, {ear2="Moonshade Earring",hands="Bhikku Gloves +2",body="Nyame Mail",feet="Nyame Sollerets"})
 	sets.precast.WS['Asuran Fists']    = set_combine(sets.precast.WS, {head="Nyame Helm",body="Nyame Mail",ring1="Sroda Ring",legs="Nyame Flanchard",feet="Nyame Sollerets",waist="Fotia Belt",hands="Bhikku Gloves +2"})
 	sets.precast.WS["Victory Smite"]   = set_combine(sets.precast.WS, {ear1="Odr Earring"})
@@ -91,7 +91,7 @@ sets.precast.FC = {ammo="Sapience Orb",
 		back=gear.str_jse_back,waist="Moonbow Belt +1",legs="Nyame Flanchard",feet="Nyame Sollerets"}
 	sets.precast.WS['Shell Crusher'] = {ammo="Pemphredo Tathlum",
 		head="Mpaca's Cap",neck="Null Loop",ear1="Alabaster Earring",ear2="Bhikku Earring +1",
-		body="Bhikku Cyclas +2",hands="Bhikku Gloves +2",ring1="Metamorph Ring +1",ring2="Murky Ring",
+		body="Bhikku Cyclas +3",hands="Bhikku Gloves +2",ring1="Metamorph Ring +1",ring2="Murky Ring",
 		back="Null Shawl",waist="Null Belt",legs="Bhikku Hose +3",feet="Anch. Gaiters +4"}
 
 	sets.precast.WS['Raging Fists'].Ngai  = set_combine(sets.precast.WS.Ngai, {ear1="Moonshade Earring"})
@@ -104,7 +104,7 @@ sets.precast.FC = {ammo="Sapience Orb",
 
 	sets.precast.WS['Raging Fists'].PDL   = set_combine(sets.precast.WS.PDL, {ear2="Moonshade Earring",ammo="Crepuscular Pebble",})
 	sets.precast.WS['Howling Fist'].PDL   = set_combine(sets.precast.WS.PDL, {ear2="Moonshade Earring",ammo="Crepuscular Pebble",body="Nyame Mail",feet="Nyame Sollerets"})
-	sets.precast.WS['Asuran Fists'].PDL    = set_combine(sets.precast.WS.PDL, {head="Nyame Helm",body="Nyame Mail",ring1="Sroda Ring",feet="Nyame Sollerets",waist="Fotia Belt",ammo="Crepuscular Pebble"})
+	sets.precast.WS['Asuran Fists'].PDL    = set_combine(sets.precast.WS.PDL, {head="Nyame Helm",body="Bhikku Cyclas +3",ring1="Sroda Ring",feet="Nyame Sollerets",waist="Fotia Belt",ammo="Crepuscular Pebble"})
 	sets.precast.WS["Victory Smite"].PDL   = set_combine(sets.precast.WS.PDL, {ear1="Odr Earring"})
 	sets.precast.WS['Shijin Spiral'].PDL   = set_combine(sets.precast.WS.PDL, {back=gear.dex_jse_back,ear1="Mache Earring +1"})
 	sets.precast.WS['Dragon Kick'].PDL    = set_combine(sets.precast.WS.PDL, {body="Nyame Mail",ear2="Moonshade Earring",ammo="Crepuscular Pebble",feet="Nyame Sollerets"})
@@ -158,22 +158,22 @@ sets.precast.WS["Cataclysm"]={ammo="Knobkierrie",
 
 	-- Normal melee sets
 	sets.engaged = {ammo="Coiste Bodhar", 
-		head="Bhikku Crown +2",neck="Mnk. Nodowa +1",ear1="Schere Earring",ear2="Sherida Earring",
+		head="Bhikku Crown +3",neck="Mnk. Nodowa +1",ear1="Schere Earring",ear2="Sherida Earring",
 		body="Malignance Tabard",hands="Malignance Gloves",ring1="Niqmaddu Ring",ring2="Gere Ring",
 		back=gear.dex_jse_back,waist="Moonbow Belt +1",legs="Bhikku Hose +3",feet="Malignance Boots"}
 
 		sets.engaged.Acc = {ammo="Coiste Bodhar", 
-		head="Bhikku Crown +2",neck="Mnk. Nodowa +1",ear1="Schere Earring",ear2="Bhikku Earring +1",
+		head="Bhikku Crown +3",neck="Mnk. Nodowa +1",ear1="Schere Earring",ear2="Bhikku Earring +1",
 		body="Malignance Tabard",hands="Malignance Gloves",ring1="Niqmaddu Ring",ring2="Gere Ring",
 		back=gear.dex_jse_back,waist="Moonbow Belt +1",legs="Bhikku Hose +3",feet="Malignance Boots"}
 	-- Defensive melee hybrid sets
 sets.engaged.Meva = {ammo="Coiste Bodhar", 
-		head="Bhikku Crown +2",neck="Mnk. Nodowa +1",ear1="Schere Earring",ear2="Sherida Earring",
+		head="Bhikku Crown +3",neck="Mnk. Nodowa +1",ear1="Schere Earring",ear2="Sherida Earring",
 		body="Malignance Tabard",hands="Malignance Gloves",ring1="Niqmaddu Ring",ring2="Gere Ring",
 		back="Null Shawl",waist="Moonbow Belt +1",legs="Bhikku Hose +3",feet="Malignance Boots"}	
 
 	sets.engaged.Ngai= {ammo="Coiste Bodhar", 
-		head="Bhikku Crown +2",neck="Mnk. Nodowa +1",ear1="Schere Earring",ear2="Sherida Earring",
+		head="Bhikku Crown +3",neck="Mnk. Nodowa +1",ear1="Schere Earring",ear2="Sherida Earring",
 		body="Malignance Tabard",hands="Nyame Gauntlets",ring1="Niqmaddu Ring",ring2="Gere Ring",
 		back=gear.dex_jse_back,waist="Moonbow Belt +1",legs="Bhikku Hose +3",feet="Nyame Sollerets"}	
 	-- Hundred Fists/Impetus melee set mods
@@ -183,8 +183,8 @@ sets.engaged.Meva = {ammo="Coiste Bodhar",
 
 	sets.buff.Doom = set_combine(sets.buff.Doom, {})
 --	sets.buff.Sleep = {head="Frenzy Sallet"}
-	sets.buff.Impetus = {body="Bhikku Cyclas +2",ear1="Schere Earring"}
-    sets.buff.impetusWS= {body="Bhikku Cyclas +2"}
+	sets.buff.Impetus = {body="Bhikku Cyclas +3",ear1="Schere Earring"}
+    sets.buff.impetusWS= {body="Bhikku Cyclas +3"}
 	sets.buff.Footwork = {feet="Anch. Gaiters +4"}
 	sets.buff.FootworkWS = {feet="Anch. Gaiters +4",neck="Mnk. Nodowa +1"}
 	sets.buff.Boost = {waist="Ask Sash"}

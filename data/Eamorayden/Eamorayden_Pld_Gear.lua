@@ -4,11 +4,12 @@ function user_job_setup()
 
     state.CastingMode:options('SIRD','Normal','DT') 
 	state.IdleMode:options('Idle','Magic','Aminon') 
-	state.Weapons:options('SakpataDuban','SakpataAegis','BrilSriv','SakpataSriv','Aminon')
+	state.Weapons:options('SakpataDuban','SakpataAegis','BrilSriv','Aminon')
+
 	state.UnlockWeapons = M(true, 'Unlock Weapons')
 	state.AutoEmblem = M(false, 'Auto Emblem')
-	state.HybridMode:options('Normal','Tank')
-    state.WeaponskillMode:options('Normal','DT','DD','PDL')
+	state.HybridMode:options('Normal','Tank','DD')
+    state.WeaponskillMode:options('Normal','PDL','DT')
 	
 	gear.fastcast_jse_back = {name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','"Fast Cast"+10','Phys. dmg. taken-10%'}}
 	gear.idle_jse_back = {name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Damage taken-5%',}}
@@ -113,11 +114,6 @@ function init_gear_sets()
     sets.precast.WS.Tank=set_combine(sets.precast.WS,{ear2="Chev. Earring +1"})
     sets.precast.WS.DT=set_combine(sets.precast.WS.Tank,{})
 
-    sets.precast.WS.DD={ammo={name="Coiste Bodhar",priority=3},
-        head={name="Nyame Helm",priority=91},neck={name="Rep. Plat. Medal",priority=1},ear1={name="Moonshade Earring",priority=4},ear2={name="Thrud Earring",priority=1},
-        body={name="Nyame Mail",priority=136},hands={name="Nyame Gauntlets",priority=91},ring1={name="Cornelia's Ring",priority=6},ring2={name="Epaminondas's Ring",priority=7},
-        back=gear.wsd_jse_back,{priority=5},waist={name="Sailfi Belt +1",priority=8},legs={name="Nyame Flanchard",priority=114},feet={name="Nyame Sollerets",priority=68}}
-
     sets.precast.WS.PDL={ammo={name="Crepuscular Pebble",priority=3},
         head={name="Nyame Helm",priority=91},neck={name="Rep. Plat. Medal",priority=1},ear1={name="Moonshade Earring",priority=4},ear2={name="Thrud Earring",priority=1},
         body={name="Nyame Mail",priority=136},hands={name="Nyame Gauntlets",priority=91},ring1={name="Cornelia's Ring",priority=6},ring2={name="Sroda Ring",priority=7},
@@ -165,7 +161,7 @@ function init_gear_sets()
 	--------------------------------------
 		
     sets.midcast.FastRecast={ammo={name="Sapience Orb",priority=3},
-        head={name="Chev. Armet +2",priority=135},neck={name="Orunmila's Torque",priority=1},ear1={name="Etiolation Earring",priority=4},ear2={name="Loquac. Earring",priority=4},
+        head={name="Sworn Crow",priority=141},neck={name="Orunmila's Torque",priority=1},ear1={name="Etiolation Earring",priority=4},ear2={name="Loquac. Earring",priority=4},
         body={name="Rev. Surcoat +4",priority=264},hands={name="Sworn Gauntlets",priority=96},ring1={name="Kishar Ring",priority=7},ring2={name="Murky Ring",priority=2},
         back=gear.fastcast_jse_back,{priority=60},waist={name="Plat. Mog. Belt",priority=250},legs={name="Sworn Brais",priority=164},feet={name="Chev. Sabatons +3",priority=52}}
     
@@ -205,13 +201,13 @@ function init_gear_sets()
         back=gear.idle_jse_back,{priority=60},waist={name="Sroda Belt",priority=4},legs={name="Sworn Brais",priority=164},feet={name="Sworn Sabatons",priority=119}}
 		
     sets.midcast.Reprisal = {ammo={name="Sapience Orb",priority=3},
-        head={name="Chev. Armet +2",priority=135},neck={name="Orunmila's Torque",priority=1},ear1={name="Tuisto Earring",priority=150},ear2={name="Alabaster Earring",priority=100},
+        head={name="Sworn Crown",priority=141},neck={name="Orunmila's Torque",priority=1},ear1={name="Enchanter's Earring +1",priority=9},ear2={name="Alabaster Earring",priority=100},
         body={name="Shabti Cuirass +1",priority=115},hands={name="Sworn Gauntlets",priority=96},ring1={name="Kishar Ring",priority=3},ring2={name="Murky Ring",priority=6},
         back=gear.fastcast_jse_back,{priority=60},waist={name="Plat. Mog. Belt",priority=250},legs={name="Sworn Brais",priority=164},feet={name="Chev. Sabatons +3",priority=52}}
 
     sets.midcast.Reprisal.DT= {ammo={name="Sapience Orb",priority=3},
-        head={name="Chev. Armet +2",priority=135},neck={name="Loricate Torque +1",priority=1},ear1={name="Etiolation Earring",priority=50},ear2={name="Alabaster Earring",priority=100},
-        body={name="Sakpata's Plate",priority=171},hands={name="Sakpata's Gauntlets",priority=91},ring1={name="Kishar Ring",priority=3},ring2={name="Murky Ring",priority=6},
+        head={name="Sworn Crown",priority=141},neck={name="Orunmila's Torque",priority=1},ear1={name="Enchanter's Earring +1",priority=9},ear2={name="Alabaster Earring",priority=100},
+        body={name="Sakpata's Plate",priority=136},hands={name="Sworn Gauntlets",priority=96},ring1={name="Kishar Ring",priority=3},ring2={name="Murky Ring",priority=6},
         back=gear.fastcast_jse_back,{priority=60},waist={name="Plat. Mog. Belt",priority=250},legs={name="Sworn Brais",priority=164},feet={name="Chev. Sabatons +3",priority=52}}
 
     sets.midcast['Enhancing Magic'] = {ammo={name="Pemphredo Tathlum",priority=3},
@@ -317,7 +313,7 @@ function init_gear_sets()
     sets.idle.Aminon={ammo={name="Vanir Battery",priority=3},
     head={name="Null Masque",priority=100},neck={name="Coatl Gorget +1",priority=2},ear1={name="Tuisto Earring",priority=150},ear2={name="Night Earring",priority=4},
     body={name="Adamantite Armor",priority=182},hands={name="Sakpata's Gauntlets",priority=91},ring1={name="Apeile Ring +1",priority=6},ring2={name="Vexer Ring +1",priority=55},
-    back=gear.idle_jse_back,{priority=60},waist={name="Null Belt",priority=7},legs={name="Sakpata's Cuisses",priority=114},feet={name="Sakpata's Leggings",priority=68}}
+    back=gear.idle_jse_back,{priority=60},waist={name="Null Belt",priority=7},legs={name="Sakpata's Cuisses",priority=114},feet={name="Nyame Sollerets",priority=68}}
 
     sets.Harness=set_combine(sets.idle.Aminon,{body={name="Volte Harness",priority=136}})
 
@@ -339,9 +335,10 @@ function init_gear_sets()
 	sets.weapons.NaeglingBlurred = {main="Naegling",sub="Blurred Shield +1"} --unga bunga
     sets.weapons.SakpataPriwen = {main="Sakpata's Sword",sub="Priwen"} --gaol adds maybe
     sets.weapons.Sixstep ={main="Reikiko",sub="Diamond Aspis"} --6 step bullshit 
-    sets.weapons.Aminon ={main="Reikiko",sub="Aegis"} --Aminon because i haven't made an excal
+    sets.weapons.Aminon ={main="Excalibur",sub="Aegis"} --
     sets.weapons.BrilSriv={main="Brilliance",sub="Srivatsa"} --Kiting
     sets.weapons.SakpataSriv={main="Sakpata's Sword",sub="Srivatsa"} 
+    sets.weapons.Trial={main="Excalibur",sub="Diamond Aspis"}
 	--------------------------------------
 	-- Engaged sets
 	--------------------------------------
@@ -350,6 +347,11 @@ function init_gear_sets()
         head={name="Sakpata's Helm",priority=91},neck={name="Unmoving Collar +1",priority=200},ear1={name="Crep. Earring",priority=5},ear2={name="Cessance Earring",priority=6},
         body={name="Sakpata's Plate",priority=136},hands={name="Sakpata's Gauntlets",priority=91},ring1=gear.left_moonlight,{priority=109},ring2=gear.right_moonlight,{priority=110},
         back={name="Null Shawl",priority=7},waist={name="Sailfi Belt +1",priority=7},legs={name="Sakpata's Cuisses",priority=114},feet={name="Sakpata's Leggings",priority=68}}
+
+         sets.engaged.DD = {ammo={name="Coiste Bodhar",priority=3},
+        head={name="Sakpata's Helm",priority=91},neck={name="Vim Torque +1",priority=20},ear1={name="Dedition Earring",priority=5},ear2={name="Cessance Earring",priority=7},
+        body={name="Hjarrandi Breast.",priority=228},hands={name="Sakpata's Gauntlets",priority=91},ring1={name="Petrov Ring",priority=6},ring2={name="Chirich Ring +1",priority=6},
+        back={name="Null Shawl",priority=7},waist={name="Sailfi Belt +1",priority=7},legs={name="Sakpata's Cuisses",priority=114},feet={name="Carmine Greaves +1",priority=95}}
 
       sets.engaged.Tank = {ammo={name="Coiste Bodhar",priority=3},
         head={name="Sakpata's Helm",priority=91},neck={name="Warder's Charm +1",priority=2},ear1={name="Crep. Earring",priority=6},ear2={name="Alabaster Earring",priority=100},
