@@ -212,11 +212,11 @@ function init_gear_sets()
 
     sets.midcast.CureNuke=set_combine(sets.midcast.Holy,{})
 	sets.midcast.HolyII=set_combine(sets.midcast.Holy,{})
-	sets.midcast.Banish=set_combine(sets.midcast.Holy,{})
+	sets.midcast.Banish=set_combine(sets.midcast.Holy,{hands="Fanatic Gloves",ear1="Saxnot Earring",back="Null Shawl"})
 	sets.midcast.BanishII=set_combine(sets.midcast.Banish,{})
 	sets.midcast.BanishIII=set_combine(sets.midcast.Banish,{})
-	sets.midcast.Banishga=set_combine(sets.midcast.Holy,{hands="Fanatic Gloves"})
-	sets.midcast.BanishgaII=set_combine(sets.midcast.Holy,{hands="Fanatic Gloves"})
+	sets.midcast.Banishga=set_combine(sets.midcast.Banish,{})
+	sets.midcast.BanishgaII=set_combine(sets.midcast.Banish,{})
 
     sets.midcast.Flash= {Main="Grioavolr",sub="Clerisy Strap +1",ammo="Sapience Orb",
 		head="Null Masque",neck="Unmoving Collar +1",ear1="Friomisi Earring",ear2="Cryptic Earring",

@@ -161,7 +161,7 @@ function init_gear_sets()
 	--------------------------------------
 		
     sets.midcast.FastRecast={ammo={name="Sapience Orb",priority=3},
-        head={name="Sworn Crow",priority=141},neck={name="Orunmila's Torque",priority=1},ear1={name="Etiolation Earring",priority=4},ear2={name="Loquac. Earring",priority=4},
+        head={name="Sakpata's Helm",priority=91},neck={name="Orunmila's Torque",priority=1},ear1={name="Etiolation Earring",priority=4},ear2={name="Loquac. Earring",priority=4},
         body={name="Rev. Surcoat +4",priority=264},hands={name="Sworn Gauntlets",priority=96},ring1={name="Kishar Ring",priority=7},ring2={name="Murky Ring",priority=2},
         back=gear.fastcast_jse_back,{priority=60},waist={name="Plat. Mog. Belt",priority=250},legs={name="Sworn Brais",priority=164},feet={name="Chev. Sabatons +3",priority=52}}
     
@@ -200,7 +200,7 @@ function init_gear_sets()
         body={name="Sakpata's Plate",priority=171},hands={name="Sakpata's Gauntlets",priority=91},ring1=gear.left_moonlight,{priority=109},ring2=gear.right_moonlight,{priority=110},
         back=gear.idle_jse_back,{priority=60},waist={name="Sroda Belt",priority=4},legs={name="Sworn Brais",priority=164},feet={name="Sworn Sabatons",priority=119}}
 		
-    sets.midcast.Reprisal = {ammo={name="Sapience Orb",priority=3},
+    sets.midcast.Reprisal = {ammo={name="Sapience Orb",priority=4},
         head={name="Sworn Crown",priority=141},neck={name="Orunmila's Torque",priority=1},ear1={name="Enchanter's Earring +1",priority=9},ear2={name="Alabaster Earring",priority=100},
         body={name="Shabti Cuirass +1",priority=115},hands={name="Sworn Gauntlets",priority=96},ring1={name="Kishar Ring",priority=3},ring2={name="Murky Ring",priority=6},
         back=gear.fastcast_jse_back,{priority=60},waist={name="Plat. Mog. Belt",priority=250},legs={name="Sworn Brais",priority=164},feet={name="Chev. Sabatons +3",priority=52}}
@@ -220,7 +220,7 @@ function init_gear_sets()
         body={name="Shabti Cuirass +1",priority=115},hands={name="Sakpata's Gauntlets",priority=91},ring1=gear.left_moonlight,{priority=109},ring2=gear.right_moonlight,{priority=110},
         back=gear.fastcast_jse_back,{priority=60},waist={name="Siegel Sash",priority=4},legs={name="Sworn Brais",priority=164},feet={name="Sworn Sabatons",priority=116}}
 
-    sets.midcast['Enhancing Magic'].DT= {ammo={name="Crepuscular Pebble",priority=3},
+    sets.midcast['Enhancing Magic'].DT= {ammo={name="Crepuscular Pebble",priority=4},
         head={name="Sakpata's Helm",priority=91},neck={name="Loricate Torque +1",priority=1},ear1={name="Tuisto Earring",priority=150},ear2={name="Chev. Earring +1",priority=6},
         body={name="Sakpata's Plate",priority=171},hands={name="Sakpata's Gauntlets",priority=91},ring1={name="Purity Ring",priority=3},ring2={name="Murky Ring",priority=7},
         back=gear.idle_jse_back,{priority=60},waist={name="Plat. Mog. Belt",priority=250},legs={name="Sworn Brais",priority=164},feet={name="Sworn Sabatons",priority=116}}
@@ -243,7 +243,7 @@ function init_gear_sets()
     sets.midcast.Shell.SIRD=set_combine(sets.midcast['Enhancing Magic'].SIRD,{})
 
 	sets.midcast['Enlight'] = {ammo={name="Crepuscular Pebble",priority=3},
-        head={name="Jumalik Helm",priority=45},neck={name="Hoxne Torque",priority=1},ear1={name="Etiolation Earring",priority=50},ear2={name="Alabaster Earring",priority=100},
+        head={name="Jumalik Helm",priority=45},neck={name="Hoxne Torque",priority=1},ear1={name="Saxnot Earring",priority=8},ear2={name="Alabaster Earring",priority=100},
         body={name="Rev. Surcoat +4",priority=264},hands={name="Eschite Gauntlets",priority=29},ring1=gear.left_stinky,{priority=6},ring2=gear.right_stinky,{priority=5},
         back=gear.enmity_jse_back,{priority=60},waist={name="Plat. Mog. Belt",priority=250},legs={name="Sworn Brais",priority=164},feet={name="Sworn Sabatons",priority=116}}
 

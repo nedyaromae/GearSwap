@@ -32,7 +32,7 @@ function init_gear_sets()
 	sets.precast.JA['Focus'] = {head="Anchor. Crown +1"}
 	sets.precast.JA['Provoke']= {ring2="Supershear Ring",ring1="Eihwaz Ring",ear1="Cryptic Earring",ear2="Friomisi Earring",neck="Moonlight necklace",ammo="Sapience Orb",waist="Kasiri Belt",head="Halitus Helm",hands="Kurys Gloves",body="Emet Harness +1"}
 --	sets.precast.JA['Counterstance'] = {} --feet="Hesychast's Gaiters +1"
-	sets.precast.JA['Footwork'] = {feet="Bhikku Gaiters +2"}
+	sets.precast.JA['Footwork'] = {feet="Bhikku Gaiters +3"}
 --	sets.precast.JA['Formless Strikes'] = {body="Hesychast's Cyclas"}
 --	sets.precast.JA['Mantra'] = {feet="Mel. Gaiters +2"} --feet="Hesychast's Gaiters +1"
 
@@ -66,7 +66,7 @@ sets.precast.FC = {ammo="Sapience Orb",
 
 	sets.precast.WS.PDL = {ammo="Coiste Bodhar",
 		head="Mpaca's Cap",neck="Mnk. Nodowa +1",ear1="Schere Earring",ear2="Sherida Earring",
-		body="Mpaca's Doublet",hands="Bhikku Gloves +2",ring1="Niqmaddu Ring",ring2="Gere Ring",
+		body="Mpaca's Doublet",hands="Bhikku Gloves +3",ring1="Niqmaddu Ring",ring2="Gere Ring",
 		back=gear.str_jse_back,waist="Moonbow Belt +1",legs="Mpaca's Hose",feet="Mpaca's Boots"}	
 	
 	sets.precast.WS.Ngai={ammo="Coiste Bodhar",
@@ -77,8 +77,8 @@ sets.precast.FC = {ammo="Sapience Orb",
 	-- Specific weaponskill sets. 
 
 	sets.precast.WS['Raging Fists']    = set_combine(sets.precast.WS, {ear2="Moonshade Earring",legs="Nyame Flanchard",body="Bhikku Cyclas +3"})
-	sets.precast.WS['Howling Fist']    = set_combine(sets.precast.WS, {ear2="Moonshade Earring",hands="Bhikku Gloves +2",body="Nyame Mail",feet="Nyame Sollerets"})
-	sets.precast.WS['Asuran Fists']    = set_combine(sets.precast.WS, {head="Nyame Helm",body="Nyame Mail",ring1="Sroda Ring",legs="Nyame Flanchard",feet="Nyame Sollerets",waist="Fotia Belt",hands="Bhikku Gloves +2"})
+	sets.precast.WS['Howling Fist']    = set_combine(sets.precast.WS, {ear2="Moonshade Earring",hands="Bhikku Gloves +3",body="Nyame Mail",feet="Nyame Sollerets"})
+	sets.precast.WS['Asuran Fists']    = set_combine(sets.precast.WS, {head="Nyame Helm",body="Nyame Mail",ring1="Sroda Ring",legs="Nyame Flanchard",feet="Nyame Sollerets",waist="Fotia Belt",hands="Bhikku Gloves +3"})
 	sets.precast.WS["Victory Smite"]   = set_combine(sets.precast.WS, {ear1="Odr Earring"})
 	sets.precast.WS['Shijin Spiral']   = set_combine(sets.precast.WS, {back=gear.dex_jse_back})
 	sets.precast.WS['Dragon Kick'] =  {ammo="Coiste Bodhar", 
@@ -91,7 +91,7 @@ sets.precast.FC = {ammo="Sapience Orb",
 		back=gear.str_jse_back,waist="Moonbow Belt +1",legs="Nyame Flanchard",feet="Nyame Sollerets"}
 	sets.precast.WS['Shell Crusher'] = {ammo="Pemphredo Tathlum",
 		head="Mpaca's Cap",neck="Null Loop",ear1="Alabaster Earring",ear2="Bhikku Earring +1",
-		body="Bhikku Cyclas +3",hands="Bhikku Gloves +2",ring1="Metamorph Ring +1",ring2="Murky Ring",
+		body="Bhikku Cyclas +3",hands="Bhikku Gloves +3",ring1="Metamorph Ring +1",ring2="Murky Ring",
 		back="Null Shawl",waist="Null Belt",legs="Bhikku Hose +3",feet="Anch. Gaiters +4"}
 
 	sets.precast.WS['Raging Fists'].Ngai  = set_combine(sets.precast.WS.Ngai, {ear1="Moonshade Earring"})
