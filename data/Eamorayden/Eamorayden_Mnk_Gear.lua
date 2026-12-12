@@ -102,13 +102,13 @@ sets.precast.FC = {ammo="Sapience Orb",
 
 
 
-	sets.precast.WS['Raging Fists'].PDL   = set_combine(sets.precast.WS.PDL, {ear2="Moonshade Earring",ammo="Crepuscular Pebble",})
+	sets.precast.WS['Raging Fists'].PDL   = set_combine(sets.precast.WS.PDL, {ear2="Moonshade Earring",ammo="Crepuscular Pebble",body="Bhikku Cyclas +3"})
 	sets.precast.WS['Howling Fist'].PDL   = set_combine(sets.precast.WS.PDL, {ear2="Moonshade Earring",ammo="Crepuscular Pebble",body="Nyame Mail",feet="Nyame Sollerets"})
 	sets.precast.WS['Asuran Fists'].PDL    = set_combine(sets.precast.WS.PDL, {head="Nyame Helm",body="Bhikku Cyclas +3",ring1="Sroda Ring",feet="Nyame Sollerets",waist="Fotia Belt",ammo="Crepuscular Pebble"})
 	sets.precast.WS["Victory Smite"].PDL   = set_combine(sets.precast.WS.PDL, {ear1="Odr Earring"})
 	sets.precast.WS['Shijin Spiral'].PDL   = set_combine(sets.precast.WS.PDL, {back=gear.dex_jse_back,ear1="Mache Earring +1"})
 	sets.precast.WS['Dragon Kick'].PDL    = set_combine(sets.precast.WS.PDL, {body="Nyame Mail",ear2="Moonshade Earring",ammo="Crepuscular Pebble",feet="Nyame Sollerets"})
-	sets.precast.WS['Tornado Kick'].PDL    = set_combine(sets.precast.WS.PDL, {ear2="Moonshade Earring",ammo="Crepuscular Pebble",body="Nyame Mail",legs="Nyame Flanchard",feet="Nyame Sollerets"})
+	sets.precast.WS['Tornado Kick'].PDL    = set_combine(sets.precast.WS.PDL, {ear2="Moonshade Earring",ammo="Crepuscular Pebble",body="Nyame Mail",feet="Nyame Sollerets"})
 
 
 

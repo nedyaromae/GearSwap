@@ -9,7 +9,7 @@ function user_job_setup()
 	state.Weapons:options('DualSavage','DualShooting','DualAeolian','DualEvis')
         state.WeaponSets:options('Default','Dual')
         weapon_sets = {
-		['Default'] = {'Savage','MeleeLS','Shooting',},
+		['Default'] = {'Savage','HotShot',,},
 		['Dual'] = {'DualSavage','DualHotShot','DualAeolian','W3HotShot','DualShooting'}}
 	    default_weapons = 'Savage'
 	    default_dual_weapons = 'DualSavage'
@@ -306,7 +306,7 @@ sets.Harness=set_combine(sets.STP, {body="Volte Harness"})
     sets.weapons.Savage = {main="Naegling",sub="Nusku Shield",range="Anarchy +2"}
     sets.weapons.Shooting ={main=gear.LanunPathA,sub="Nusku Shield",range="Fomalhaut"}
     sets.weapons.Evis={main="Tauret",sub="Nusku Shield",range="Anarchy +2"}
-    sets.weapons.MeleeLS={main=gear.RostamPathB,sub="Nusku Shield",range="Fomalhaut"}
+    sets.weapons.HotShot={main=gear.RostamPathB,sub="Nusku Shield",range="Fomalhaut"}
    
     
     
