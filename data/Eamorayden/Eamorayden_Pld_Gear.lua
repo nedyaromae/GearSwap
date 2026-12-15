@@ -41,8 +41,8 @@ function init_gear_sets()
 		
     sets.Enmity.SIRD = {ammo={name="Staunch Tathlum +1",priority=3},
         head={name="Souv. Schaller +1",priority=280},neck={name="Moonlight Necklace",priority=1},ear1={name="Cryptic Earring",priority=40},ear2={name="Alabaster Earring",priority=100},
-        body={name="Chev. Cuirass +2",priority=141},hands={name="Macabre Gauntlets +1",priority=89},ring1={name="Defending Ring",Priority=15},ring2={name="Murky Ring",priority=5},
-        back=gear.enmity_jse_back,{priority=60},waist={name="Plat. Mog. Belt",priority=270},legs={name="Founder's Hose",priority=54},feet={name="Chev. Sabatons +3",priority=52}}
+        body={name="Chev. Cuirass +3",priority=151},hands={name="Souv. Handsch. +1",priority=239},ring1={name="Defending Ring",Priority=15},ring2={name="Murky Ring",priority=5},
+        back=gear.enmity_jse_back,{priority=60},waist={name="Creed Baudrier",priority=40},legs={name="Founder's Hose",priority=54},feet={name="Chev. Sabatons +3",priority=52}}
 
     
 		
@@ -232,7 +232,7 @@ function init_gear_sets()
 
     sets.midcast['Enhancing Magic'].SIRD={ammo={name="Staunch Tathlum +1",priority=1},
         head={name="Souv. Schaller +1",priority=280},neck={name="Moonlight Necklace",priority=2},ear1={name="Tuisto Earring",priority=150},ear2={name="Alabaster Earring",priority=100},
-        body={name="Chev. Cuirass +2",priority=141},hands={name="Sakpata's Gauntlets",priority=91},ring1=gear.left_moonlight,{priority=110},ring2={name="Murky Ring",priority=11},
+        body={name="Chev. Cuirass +3",priority=151},hands={name="Sakpata's Gauntlets",priority=91},ring1=gear.left_moonlight,{priority=110},ring2={name="Murky Ring",priority=11},
         back=gear.fastcast_jse_back,{priority=60},waist={name="Flume Belt +1",priority=3},legs={name="Founder's Hose",priority=54},feet={name="Sworn Sabatons",priority=116}}
 
     sets.midcast['Blue Magic']['Cocoon']=set_combine(sets.midcast['Enhancing Magic'].SIRD,{})

@@ -38,7 +38,7 @@ function init_gear_sets()
 
     -- 	 sets for spells
     sets.precast.FC = {main="Grioavolr",sub="Clerisy Strap +1",ammo="Impatiens",
-		head="Ebers Cap +2",neck="Cleric's Torque",ear1="Etiolation Earring",ear2="Malignance Earring",
+		head="Ebers Cap +3",neck="Cleric's Torque",ear1="Etiolation Earring",ear2="Malignance Earring",
 		body="Inyanga Jubbah +2",hands="Fanatic Gloves",ring1="Kishar Ring",ring2="Lebeche Ring",
 		back=gear.fc_jse_back,waist="Witful Belt",legs="Sworn Brais",feet="Sworn Sabatons"}
 	
@@ -112,7 +112,7 @@ function init_gear_sets()
     -- Cure sets
 
 	sets.midcast.Cure = {Main="Queller Rod",sub="Diamond Aspis",ammo="Staunch Tathlum +1",
-		head="Ebers Cap +2",neck="Cleric's Torque",ear1="Glorious Earring",ear2="Nourish. Earring +1",
+		head="Ebers Cap +3",neck="Cleric's Torque",ear1="Glorious Earring",ear2="Nourish. Earring +1",
 		body="Theo. Bliaut +4",hands="Theo. Mitts +4",ring1="Murky Ring",ring2="Defending Ring",
 		back=gear.CP_jse_back,waist="Plat. Mog. Belt",legs="Ebers Pantaloons +3",feet="Sworn Sabatons"}
 
@@ -125,19 +125,19 @@ function init_gear_sets()
 	sets.midcast.LightWeatherCuraga=set_combine(sets.midcast.Curaga,{waist="Hachirin-No-Obi"})
 	
     sets.midcast.Cure.SIRD={main="Queller Rod",sub="Diamond Aspis",ammo="Staunch Tathlum +1",
-		head="Ebers Cap +2",neck="Loricate Torque +1",ear1="Glorious Earring",ear2="Nourish. Earring +1",
+		head="Ebers Cap +3",neck="Loricate Torque +1",ear1="Glorious Earring",ear2="Nourish. Earring +1",
 		body="Theo. Bliaut +4",hands=gear.Chironic_Sirdgloves,ring1="Murky Ring",ring2="Defending Ring",
 		back=gear.CP_jse_back,waist="Emphatikos Rope",legs="Ebers Pantaloons +3",feet="Theo. Duckbills +4"}
 
     sets.midcast.CureSolace.SIRD={main="Queller Rod",sub="Diamond Aspis",ammo="Staunch Tathlum +1",
-		head="Ebers Cap +2",neck="Loricate Torque +1",ear1="Glorious Earring",ear2="Nourish. Earring +1",
+		head="Ebers Cap +3",neck="Loricate Torque +1",ear1="Glorious Earring",ear2="Nourish. Earring +1",
 		body="Ebers Bliaut +3",hands=gear.Chironic_Sirdgloves,ring1="Murky Ring",ring2="Defending Ring",
 		back=gear.CP_jse_back,waist="Emphatikos Rope",legs="Ebers Pantaloons +3",feet="Theo. Duckbills +4"}
 
     sets.midcast.Curaga.SIRD=set_combine(sets.midcast.Cure.SIRD,{})	
 
 	sets.midcast.MeleeCure={ammo="Staunch Tathlum +1",
-		head="Ebers Cap +2",neck="Cleric's Torque",ear1="Alabaster Earring",ear2="Nourish. Earring +1",
+		head="Ebers Cap +3",neck="Cleric's Torque",ear1="Alabaster Earring",ear2="Nourish. Earring +1",
 		body="Theo. Bliaut +4",hands="Theo. Mitts +4",ring1="Murky Ring",ring2="Defending Ring",
 		back=gear.CP_jse_back,waist="Plat. Mog. Belt",legs="Ebers Pantaloons +3",feet="Kaykaus Boots"}
 
@@ -152,7 +152,7 @@ function init_gear_sets()
 		back=gear.fc_jse_back,waist="Bishop's Sash",legs="Theo. Pant. +4",feet="Vanya Clogs"}
 
     sets.midcast.StatusRemoval = {Main="Queller Rod",sub="Diamond Aspis",ammo="Sapience Orb",
-		head="Ebers Cap +2",neck="Cleric's Torque",ear1="Alabaster Earring",ear2="Ebers Earring +1",
+		head="Ebers Cap +3",neck="Cleric's Torque",ear1="Alabaster Earring",ear2="Ebers Earring +1",
 		body="Inyanga Jubbah +2",hands="Fanatic Gloves",ring1="Murky Ring",ring2="Defending Ring",
 		back=gear.fc_jse_back,waist="Witful Belt",legs="Sworn Brais",feet="Sworn Sabatons"}
 		
@@ -191,7 +191,7 @@ function init_gear_sets()
 		back=gear.fc_jse_back,waist="Embla Sash",legs="Theo. Pant. +4",feet="Theo. Duckbills +4"}
 	
 	sets.midcast.BarElement = {main="Beneficus",sub="Ammurapi Shield",ammo="Staunch Tathlum +1",
-		head="Ebers Cap +2",neck="Loricate Torque +1",ear1="Alabaster Earring",ear2="Mimir Earring",
+		head="Ebers Cap +3",neck="Loricate Torque +1",ear1="Alabaster Earring",ear2="Mimir Earring",
 		body="Ebers Bliaut +3",hands="Ebers Mitts +2",ring1="Murky Ring",ring2="Stikini Ring",
 		back=gear.fc_jse_back,waist="Embla Sash",legs="Piety Pantaln. +3",feet="Ebers Duckbills +2"}
 		
@@ -245,7 +245,7 @@ function init_gear_sets()
 	sets.midcast.Dispelga = set_combine(sets.midcast['Enfeebling Magic'],{main="Daybreak"})
 
 	sets.HPCure={main="Daybreak",sub="Diamond Aspis",ammo="Sapience Orb",
-		head="Ebers Cap +2",neck="Unmoving Collar +1",ear1="Alabaster Earring",ear2="Tuisto Earring",
+		head="Ebers Cap +3",neck="Unmoving Collar +1",ear1="Alabaster Earring",ear2="Tuisto Earring",
 		body="Adamantite Armor",hands="Sworn Gauntlets",ring1="Vexer Ring +1",ring2="Eihwaz Ring",
 		back="Moonbeam Cape",waist="Plat. Mog. Belt",legs="Ebers Pantaloons +3",feet="Sworn Sabatons"}
 
