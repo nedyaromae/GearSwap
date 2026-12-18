@@ -271,7 +271,7 @@ function init_gear_sets()
         back="Null Shawl",waist="Null Belt",legs="Nyame Flanchard",feet="Nyame Sollerets"}
 
         sets.idle.Aminon= {ammo=gear.RAbullet,
-        head="Null Masque",neck="Ainia Collar",ear1="Dedition Earring",ear2="Crep. Earring",
+        head="Null Masque",neck="Rep. Plat. Medal",ear1="Dedition Earring",ear2="Crep. Earring",
         body="Malignance Tabard",hands="Malignance Gloves",ring1="Crepuscular Ring",ring2="Chirich Ring +1",
         back=gear.tp_ranger_jse_back,waist="Sweordfaetels +1",legs="Chas. Culottes +3",feet="Malignance Boots"}
     sets.Kiting = {ring1="Shneddick Ring"}
@@ -285,7 +285,7 @@ function init_gear_sets()
     sets.Phalanx_Received={
 		head="Taeon Chapeau",neck="Loricate Torque +1",ear1="Alabaster Earring",ear2="Eabani Earring",
         body=gear.TaeonPhalanxBody,hands="Herculean Gloves",ring1="Defending Ring",ring2="Murky Ring",
-        back=gear.tp_ranger_jse_back,waist="Plat. Mog. Belt",legs="Taeon Tights",feet="Taeon Boots"}
+        back=gear.tp_ranger_jse_back,waist="Plat. Mog. Belt",legs="Taeon Tights",feet="Herculean Boots"}
 
     sets.STP={head="Malignance Chapeau",neck="Ainia Collar",ear1="Dedition Earring",ear2="Crep. Earring",
         body="Malignance Tabard",hands="Malignance Gloves",ring1="Crepuscular Ring",ring2="Chirich Ring +1",

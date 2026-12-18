@@ -81,7 +81,7 @@ function init_gear_sets()
 
     -- add mnd for Chivalry
     sets.precast.JA['Chivalry'] = {ammo={name="Crepuscular Pebble",priority=4},
-        head={name="Null Masque",priority=100},neck={name="Null Loop",priority=50},ear1={name="Nourish. Earring +1",priority=7},ear2={name="Hoxne Earring",priority=1},
+        head={name="Null Masque",priority=100},neck={name="Null Loop",priority=50},ear1={name="Hoxne Earring",priority=7},ear2={name="Nourish. Earring +1",priority=1},
         body={name="Adamantite Armor",priority=182},hands={name="Cab. Gauntlets +4",priority=134},ring1=gear.left_stinky,{priority=5},ring2=gear.right_stinky,{priority=8},
         back=gear.idle_jse_back,{priority=60},waist={name="Plat. Mog. Belt",priority=300},legs={name="Sworn Brais",priority=164},feet={name="Sworn sabatons",priority=119}}
 
@@ -311,7 +311,7 @@ function init_gear_sets()
     back=gear.idle_jse_back,{priority=60},waist={name="Carrier's Sash",priority=20},legs={name="Sworn Brais",priority=164},feet={name="Sworn Sabatons",priority=116}}
 
     sets.idle.Aminon={ammo={name="Vanir Battery",priority=3},
-    head={name="Null Masque",priority=100},neck={name="Coatl Gorget +1",priority=2},ear1={name="Tuisto Earring",priority=150},ear2={name="Night Earring",priority=4},
+    head={name="Null Masque",priority=100},neck={name="Coatl Gorget +1",priority=2},ear1={name="Hoxne Earring",priority=9},ear2={name="Night Earring",priority=4},
     body={name="Adamantite Armor",priority=182},hands={name="Sakpata's Gauntlets",priority=91},ring1={name="Apeile Ring +1",priority=6},ring2={name="Vexer Ring +1",priority=55},
     back={name="Null Shawl",priority=7},waist={name="Null Belt",priority=7},legs={name="Sakpata's Cuisses",priority=114},feet={name="Nyame Sollerets",priority=68}}
 
