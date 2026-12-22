@@ -42,13 +42,13 @@ function init_gear_sets()
     -- Default set for any weaponskill that isn't any more specifically defined
     sets.precast.WS = {ammo="Knobkierrie",
         head="Mpaca's Cap",neck="Rep. Plat. Medal",ear1="Moonshade Earring",ear2="Kasuga Earring +2",
-        body="Nyame Mail",hands="Nyame Gauntlets",ring1="Epaminondas's Ring",ring2="Cornelia's Ring",
+        body="Nyame Mail",hands="Kasuga Kote +3",ring1="Epaminondas's Ring",ring2="Cornelia's Ring",
         back=gear.str_wsd_jse_back,waist="Sailfi Belt +1",legs="Nyame Flanchard",feet="Nyame Sollerets"}
 
         sets.precast.WS.PDL = {ammo="Knobkierrie",
         head="Mpaca's Cap",neck="Rep. Plat. Medal",ear1="Moonshade Earring",ear2="Kasuga Earring +2",
-        body="Nyame Mail",hands="Nyame Gauntlets",ring1="Sroda Ring",ring2="Cornelia's Ring",
-        back=gear.str_wsd_jse_back,waist="Sailfi Belt +1",legs="Nyame Flanchard",feet="Nyame Sollerets"}
+        body="Nyame Mail",hands="Kasuga Kote +3",ring1="Sroda Ring",ring2="Cornelia's Ring",
+        back=gear.str_wsd_jse_back,waist="Sailfi Belt +1",legs="Nyame Flanchard",feet="Kasuga Sune-Ate +3"}
     
 	
     -- Specific weaponskill sets.  Uses the base set if an appropriate WSMod version isn't found.
@@ -124,9 +124,9 @@ sets.precast.WS['Tachi: Koki'].PDL = set_combine(sets.precast.WS['Tachi: Jinpu']
 	sets.TreasureHunter = set_combine(sets.TreasureHunter, {})
    
     sets.Phalanx_Received={ammo="Staunch Tathlum +1",
-        head="Kasuga Kabuto +2",neck="Loricate Torque +1",ear1="Dedition Earring",ear2="Kasuga Earring +2",
+        head="Kasuga Kabuto +3",neck="Loricate Torque +1",ear1="Dedition Earring",ear2="Kasuga Earring +2",
         body="Valorous Mail",hands="Nyame Gauntlets",ring1="Niqmaddu Ring",ring2="Murky Ring",
-        back="Null Shawl",waist="Sweordfaetels +1",legs="Kasuga Haidate +2",feet="Nyame Sollerets"}
+        back="Null Shawl",waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Nyame Sollerets"}
 
     sets.idle = {ammo="Staunch Tathlum +1",
 		head="Wakido Kabuto +4",neck="Rep. Plat. Medal",ear1="Alabaster Earring",ear2="Eabani Earring",
@@ -152,29 +152,29 @@ sets.precast.WS['Tachi: Koki'].PDL = set_combine(sets.precast.WS['Tachi: Jinpu']
     
     -- Normal melee group
     sets.engaged = {ammo="Coiste Bodhar",
-        head="Kasuga Kabuto +2",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
+        head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Tatena. Gote +1",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
-        back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +2",feet="Tatena. Sune. +1"}
+        back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Tatena. Sune. +1"}
 
     sets.engaged.Acc = {ammo="Coiste Bodhar",
-        head="Kasuga Kabuto +2",neck="Moonbeam Nodowa",ear1="Schere Earring",ear2="Kasuga Earring +2",
+        head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Schere Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Wakido Kote +4",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
-        back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +2",feet="Wakido Sune. +4"}
+        back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Wakido Sune. +4"}
    
     sets.engaged.PDT = {ammo="Coiste Bodhar",
-        head="Kasuga Kabuto +2",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
+        head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Mpaca's Gloves",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
-        back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +2",feet="Wakido Sune. +4"}
+        back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Wakido Sune. +4"}
 
     sets.engaged.Meva={ammo="Coiste Bodhar",
-        head="Kasuga Kabuto +2",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
+        head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Nyame Gauntlets",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
-        back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +2",feet="Nyame Sollerets"}
+        back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Nyame Sollerets"}
 
     sets.engaged.Trustssuckass={ammo="Coiste Bodhar",
-        head="Kasuga Kabuto +2",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
+        head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Wakido Kote +4",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
-        back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +2",feet="Tatena. Sune. +1"}
+        back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Tatena. Sune. +1"}
 
 	-- Weapons sets
 	sets.weapons.Dojikiri = {main="Dojikiri Yasutsuna",sub="Utu Grip"}
