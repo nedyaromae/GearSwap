@@ -41,12 +41,12 @@ function init_gear_sets()
     -- Weaponskill sets
     -- Default set for any weaponskill that isn't any more specifically defined
     sets.precast.WS = {ammo="Knobkierrie",
-        head="Mpaca's Cap",neck="Rep. Plat. Medal",ear1="Moonshade Earring",ear2="Kasuga Earring +2",
+        head="Mpaca's Cap",neck="Samurai's Nodowa +2",ear1="Moonshade Earring",ear2="Kasuga Earring +2",
         body="Nyame Mail",hands="Kasuga Kote +3",ring1="Epaminondas's Ring",ring2="Cornelia's Ring",
         back=gear.str_wsd_jse_back,waist="Sailfi Belt +1",legs="Nyame Flanchard",feet="Nyame Sollerets"}
 
         sets.precast.WS.PDL = {ammo="Knobkierrie",
-        head="Mpaca's Cap",neck="Rep. Plat. Medal",ear1="Moonshade Earring",ear2="Kasuga Earring +2",
+        head="Mpaca's Cap",neck="Samurai's Nodowa +2",ear1="Moonshade Earring",ear2="Kasuga Earring +2",
         body="Nyame Mail",hands="Kasuga Kote +3",ring1="Sroda Ring",ring2="Cornelia's Ring",
         back=gear.str_wsd_jse_back,waist="Sailfi Belt +1",legs="Nyame Flanchard",feet="Kasuga Sune-Ate +3"}
     
