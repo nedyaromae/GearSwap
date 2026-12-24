@@ -151,27 +151,27 @@ sets.precast.WS['Tachi: Koki'].PDL = set_combine(sets.precast.WS['Tachi: Jinpu']
     -- EG: sets.engaged.Dagger.Accuracy.Evasion
     
     -- Normal melee group
-    sets.engaged = {ammo="Coiste Bodhar",
+    sets.engaged = {ammo="Aurgelmir Orb",
         head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Tatena. Gote +1",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
         back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Tatena. Sune. +1"}
 
-    sets.engaged.Acc = {ammo="Coiste Bodhar",
+    sets.engaged.Acc = {ammo="Aurgelmir Orb",
         head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Schere Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Wakido Kote +4",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
         back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Wakido Sune. +4"}
    
-    sets.engaged.PDT = {ammo="Coiste Bodhar",
+    sets.engaged.PDT = {ammo="Aurgelmir Orb",
         head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Mpaca's Gloves",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
         back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Wakido Sune. +4"}
 
-    sets.engaged.Meva={ammo="Coiste Bodhar",
+    sets.engaged.Meva={ammo="Aurgelmir Orb",
         head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Nyame Gauntlets",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
         back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Nyame Sollerets"}
 
-    sets.engaged.Trustssuckass={ammo="Coiste Bodhar",
+    sets.engaged.Trustssuckass={ammo="Aurgelmir Orb",
         head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Wakido Kote +4",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
         back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Tatena. Sune. +1"}
