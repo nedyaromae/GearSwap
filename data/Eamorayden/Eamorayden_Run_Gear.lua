@@ -179,7 +179,7 @@ function init_gear_sets()
 	
 	sets.midcast.Phalanx = {ammo={name="Staunch Tathlum +1",priority=3},
         head={name="Fu. Bandeau +4",priority=66},neck={name="Hoxne Torque",priority=4},ear1={name="Alabaster Earring",priority=100},ear2={name="Erilaz Earring +2",priority=5},
-        body=gear.TaeonPhalanxBody,{priority=59},hands={name="Herculean Gloves",priority=20},ring1={name="Murky Ring",priority=7},ring2=gear.right_moonlight,{priority=110},
+        body={name="Herculean Vest",priority=61},hands={name="Herculean Gloves",priority=20},ring1={name="Murky Ring",priority=7},ring2=gear.right_moonlight,{priority=110},
         back={name="Moonbeam Cape",priority=250},waist={name="Plat. Mog. Belt",priority=300},legs={name="Taeon Tights",priority=47},feet={name="Herculean Boots",priority=9}}
 
     sets.midcast.Phalanx.DT=set_combine(sets.midcast.Phalanx,{})

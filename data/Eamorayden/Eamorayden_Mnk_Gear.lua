@@ -195,8 +195,8 @@ sets.engaged.Meva = {ammo="Coiste Bodhar",
 
 	sets.Phalanx_Received={ammo="Crepuscular Pebble",
 		head="Taeon Chapeau",neck="Loricate Torque +1",ear1="Alabaster Earring",ear2="Eabani Earring",
-        body=gear.TaeonPhalanxBody,hands="Herculean Gloves",ring1="Defending Ring",ring2="Murky Ring",
-        back=gear.dex_jse_back,waist="Plat. Mog. Belt",legs="Taeon Tights",feet="Taeon Boots"}
+        body="Herculean Vest",hands="Herculean Gloves",ring1="Defending Ring",ring2="Murky Ring",
+        back=gear.dex_jse_back,waist="Plat. Mog. Belt",legs="Taeon Tights",feet="Herculean Boots"}
 
 --	sets.Skillchain = {legs="Ryuo Hakama"}
 	

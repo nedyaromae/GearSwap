@@ -172,7 +172,7 @@ function init_gear_sets()
 		back=gear.fc_jse_back,waist="Siegel Sash",legs="Shedir Seraweels",feet="Theo. Duckbills +4"}
 
     sets.midcast.Haste= set_combine(sets.midcast['Enhancing Magic'].NoSkill,{})
-	sets.midcast.Auspice = set_combine(sets.midcast['Enhancing Magic'].NoSkill, {feet="Ebers Duckbills +2"})
+	sets.midcast.Auspice = set_combine(sets.midcast['Enhancing Magic'].NoSkill, {feet="Ebers Duckbills +3"})
 	sets.midcast.Protectra = set_combine(sets.midcast['Enhancing Magic'].NoSkill, {ring2="Sheltered Ring"})
     sets.midcast.Protect=set_combine(sets.midcast['Enhancing Magic'].NoSkill,{})
     sets.midcast.Shellra = set_combine(sets.midcast['Enhancing Magic'].NoSkill, {ring2="Sheltered Ring"})
@@ -193,7 +193,7 @@ function init_gear_sets()
 	sets.midcast.BarElement = {main="Beneficus",sub="Ammurapi Shield",ammo="Staunch Tathlum +1",
 		head="Ebers Cap +3",neck="Loricate Torque +1",ear1="Alabaster Earring",ear2="Mimir Earring",
 		body="Ebers Bliaut +3",hands="Ebers Mitts +2",ring1="Murky Ring",ring2="Stikini Ring",
-		back=gear.fc_jse_back,waist="Embla Sash",legs="Piety Pantaln. +3",feet="Ebers Duckbills +2"}
+		back=gear.fc_jse_back,waist="Embla Sash",legs="Piety Pantaln. +3",feet="Ebers Duckbills +3"}
 		
 	sets.midcast.Impact = {main="Bunzi's Rod",sub="Diamond Aspis",ammo="Pemphredo Tathlum",
 		head=empty,neck="Null Loop",ear1="Alabaster Earring",ear2="Malignance Earring",
@@ -255,7 +255,7 @@ function init_gear_sets()
 	sets.midcast['Dia II'] = {Main="Lorg Mor",sub="Archduke's Shield",ammo="Staunch Tathlum +1",
 		head="Null Masque",neck="Loricate Torque +1",ear1="Alabaster Earring",ear2="Ebers Earring +1",
 		body="Ebers Bliaut +3",hands="Ebers Mitts +2",ring1="Kishar Ring",ring2="Lebeche Ring",
-		back="Solemnity cape",waist="Obstinate Sash",legs="Ebers Pantaloons +3",feet="Ebers Duckbills +2"}
+		back="Solemnity cape",waist="Obstinate Sash",legs="Ebers Pantaloons +3",feet="Ebers Duckbills +3"}
 
     sets.Refresh_Received = {waist="Gishdubar Sash"}
 	sets.Kiting={ring2={name="Shneddick Ring",priority=4},}
@@ -273,7 +273,7 @@ function init_gear_sets()
     sets.idle.MDT={main="Daybreak",sub="Diamond Aspis",ammo="Homiliary",
 		head="Null Masque",neck="Warder's Charm +1",ear1="Alabaster Earring",ear2="Night Earring",
 		body="Ebers Bliaut +3",hands="Bunzi's Gloves",ring1="Murky Ring",ring2="Shadow Ring",
-		back="Null Shawl",waist="Null Belt",legs="Ebers Pantaloons +3",feet="Ebers Duckbills +2"}
+		back="Null Shawl",waist="Null Belt",legs="Ebers Pantaloons +3",feet="Ebers Duckbills +3"}
 
     sets.idle.Magic=set_combine(sets.idle.MDT,{})
     sets.idle.Physical=set_combine(sets.idle.PDT,{})

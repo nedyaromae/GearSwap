@@ -246,6 +246,8 @@ function init_gear_sets()
         head="Carmine Mask +1",neck="Null Loop",ear1="Enchntr. Earring +1",ear2="Alabaster Earring",
         body="Laksa. Frac +4",hands="Leyline Gloves",ring1="Kishar Ring",ring2="Metamor. Ring +1",
         back=gear.macc_fc_jse_back,waist="Null Belt",legs="Laksa. Trews +4",feet="Laksamana bottes +4"}
+
+    sets.midcast['Stun']=set_combine(sets.midcast['Absorb-TP'])
     -- Ranged gear
     sets.midcast.RA = {ammo=gear.RAbullet,
         head="Ikenga's Hat",neck="Ainia Collar",ear1="Dedition Earring",ear2="Crep. Earring",
@@ -284,7 +286,7 @@ function init_gear_sets()
 	sets.TreasureHunter = {head="Volte Cap",waist="Chaac Belt",hands="Volte Bracers"}
     sets.Phalanx_Received={
 		head="Taeon Chapeau",neck="Loricate Torque +1",ear1="Alabaster Earring",ear2="Eabani Earring",
-        body=gear.TaeonPhalanxBody,hands="Herculean Gloves",ring1="Defending Ring",ring2="Murky Ring",
+        body="Herculean Vest",hands="Herculean Gloves",ring1="Defending Ring",ring2="Murky Ring",
         back=gear.tp_ranger_jse_back,waist="Plat. Mog. Belt",legs="Taeon Tights",feet="Herculean Boots"}
 
     sets.STP={head="Malignance Chapeau",neck="Ainia Collar",ear1="Dedition Earring",ear2="Crep. Earring",
