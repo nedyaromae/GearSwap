@@ -54,19 +54,14 @@ function init_gear_sets()
     -- Specific weaponskill sets.  Uses the base set if an appropriate WSMod version isn't found.
     sets.precast.WS['Tachi: Fudo'] = set_combine(sets.precast.WS, {})
     sets.precast.WS['Tachi: Fudo'].PDL = set_combine(sets.precast.WS.PDL, {})
-   
     sets.precast.WS['Tachi: Shoha'] = set_combine(sets.precast.WS, {})
     sets.precast.WS['Tachi: Shoha'].PDL = set_combine(sets.precast.WS.PDL, {})
-    
     sets.precast.WS['Tachi: Rana'] = set_combine(sets.precast.WS, {})
     sets.precast.WS['Tachi: Rana'].PDL = set_combine(sets.precast.WS.PDL, {})
-  
     sets.precast.WS['Tachi: Kasha'] = set_combine(sets.precast.WS, {})
     sets.precast.WS['Tachi: Kasha'].PDL = set_combine(sets.precast.WS.PDL, {})
-  
     sets.precast.WS['Tachi: Gekko'] = set_combine(sets.precast.WS, {})
     sets.precast.WS['Tachi: Gekko'].PDL = set_combine(sets.precast.WS.PDL, {})
-    
     sets.precast.WS['Tachi: Yukikaze'] = set_combine(sets.precast.WS, {})
     sets.precast.WS['Tachi: Yukikaze'].PDL = set_combine(sets.precast.WS.PDL, {})
     
@@ -84,27 +79,18 @@ function init_gear_sets()
         back=gear.str_wsd_jse_back,waist="Fotia Belt",legs="Nyame Flanchard",feet="Nyame Sollerets"}
 
     sets.precast.WS['Tachi: Jinpu'].PDL = {ammo="Knobkierrie",
-        head="Nyame Helm",neck="Fotia Gorget",ear1="Moonshade Earring",ear2="Kasuga Earring +2",
-        body="Nyame Mail",hands="Nyame Gauntlets",ring1="Sroda Ring",ring2="Cornelia's Ring",
+        head="Nyame Helm",neck="Sam. Nodowa +2",ear1="Moonshade Earring",ear2="Kasuga Earring +2",
+        body="Nyame Mail",hands="Nyame Gauntlets",ring1="Epaminondas's Ring",ring2="Cornelia's Ring",
         back=gear.str_wsd_jse_back,waist="Fotia Belt",legs="Nyame Flanchard",feet="Nyame Sollerets"}
 
 sets.precast.WS['Tachi: Goten'] = set_combine(sets.precast.WS['Tachi: Jinpu'], {})
 sets.precast.WS['Tachi: Goten'].PDL = set_combine(sets.precast.WS['Tachi: Jinpu'].PDL, {})
-
- sets.precast.WS['Tachi: Kagero'] = set_combine(sets.precast.WS['Tachi: Jinpu'], {})
- sets.precast.WS['Tachi: Kagero'].PDL = set_combine(sets.precast.WS['Tachi: Jinpu'].PDL, {})
-
- sets.precast.WS['Tachi: Koki'] = set_combine(sets.precast.WS['Tachi: Jinpu'], {})
+sets.precast.WS['Tachi: Kagero'] = set_combine(sets.precast.WS['Tachi: Jinpu'], {})
+sets.precast.WS['Tachi: Kagero'].PDL = set_combine(sets.precast.WS['Tachi: Jinpu'].PDL, {})
+sets.precast.WS['Tachi: Koki'] = set_combine(sets.precast.WS['Tachi: Jinpu'], {})
 sets.precast.WS['Tachi: Koki'].PDL = set_combine(sets.precast.WS['Tachi: Jinpu'].PDL, {})
-
-
-
-
-
-
-		
-    
-
+sets.precast.WS['Thunder Thrust']=set_combine(sets.precast.WS['Tachi: Jinpu'], {})
+sets.precast.WS['Raiden Thrust']=set_combine(sets.precast.WS['Tachi: Jinpu'], {})
 	-- Swap to these on Moonshade using WS if at 3000 TP
 	sets.MaxTP = {ear1="Thrud Earring",head="Nyame Helm"}
 	
@@ -115,9 +101,6 @@ sets.precast.WS['Tachi: Koki'].PDL = set_combine(sets.precast.WS['Tachi: Jinpu']
         back="Solemnity Cape",waist="Null Belt",legs="Nyame Flanchard",feet="Nyame Sollerets"}
 		
     -- Specific spells
- 
-    
-
     -- Idle sets (default idle set not needed since the other three are defined, but leaving for testing purposes)
 	
     sets.Reraise = {head="Crepuscular Helm",body="Twilight Mail"}
@@ -135,7 +118,6 @@ sets.precast.WS['Tachi: Koki'].PDL = set_combine(sets.precast.WS['Tachi: Jinpu']
 		
    sets.idle.Weak= set_combine(sets.idle, {head="Crepuscular Helm",body="Twilight Mail"})
 		
-    
     -- Defense sets
     sets.defense.PDT = {ammo="Crepuscular Pebble",
         head="Null Masque",neck="Warder's Charm +1",ear1="Night Earring",ear2="Eabani Earring",
@@ -164,7 +146,7 @@ sets.precast.WS['Tachi: Koki'].PDL = set_combine(sets.precast.WS['Tachi: Jinpu']
     sets.engaged.PDT = {ammo="Coiste Bodhar",
         head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Nero Gauntlets",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
-        back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Wakido Sune. +4"}
+        back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Sakonji Sune-Ate +4"}
 
     sets.engaged.Meva={ammo="Coiste Bodhar",
         head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
@@ -187,7 +169,7 @@ sets.precast.WS['Tachi: Koki'].PDL = set_combine(sets.precast.WS['Tachi: Jinpu']
 	sets.buff['Third Eye'] = {} --legs="Sakonji Haidate +3"
     sets.buff.Sekkanoki = {}
     sets.buff.Sengikori = {}
-    sets.buff['Meikyo Shisui'] = {feet="Sakonji Sune-ate +2"}
+    sets.buff['Meikyo Shisui'] = {feet="Sakonji Sune-Ate +4"}
 end
 
 -- Select default macro book on initial load or subjob change.
