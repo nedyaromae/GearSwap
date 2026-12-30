@@ -91,6 +91,8 @@ sets.precast.WS['Tachi: Koki'] = set_combine(sets.precast.WS['Tachi: Jinpu'], {}
 sets.precast.WS['Tachi: Koki'].PDL = set_combine(sets.precast.WS['Tachi: Jinpu'].PDL, {})
 sets.precast.WS['Thunder Thrust']=set_combine(sets.precast.WS['Tachi: Jinpu'], {})
 sets.precast.WS['Raiden Thrust']=set_combine(sets.precast.WS['Tachi: Jinpu'], {})
+sets.precast.WS['Impulse Drive']=set_combine(sets.precast.WS,{ring1="Niqmaddu Ring"})
+sets.precast.WS['Impulse Drive'].PDL=set_combine(sets.precast.WS.PDL,{legs="Mpaca's Hose"})
 	-- Swap to these on Moonshade using WS if at 3000 TP
 	sets.MaxTP = {ear1="Thrud Earring",head="Nyame Helm"}
 	
