@@ -136,27 +136,27 @@ sets.precast.WS['Impulse Drive'].PDL=set_combine(sets.precast.WS.PDL,{legs="Mpac
     
     -- Normal melee group
     sets.engaged = {ammo="Coiste Bodhar",
-        head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
+        head="Kasuga Kabuto +3",neck="Moonlight Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Tatena. Gote +1",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
         back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Ryuo Sune-Ate +1"}
 
     sets.engaged.Acc = {ammo="Coiste Bodhar",
-        head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Schere Earring",ear2="Kasuga Earring +2",
+        head="Kasuga Kabuto +3",neck="Moonlight Nodowa",ear1="Schere Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Wakido Kote +4",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
         back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Wakido Sune. +4"}
    
     sets.engaged.PDT = {ammo="Coiste Bodhar",
-        head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
+        head="Kasuga Kabuto +3",neck="Moonlight Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Nero Gauntlets",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
         back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Sakonji Sune-Ate +4"}
 
     sets.engaged.Meva={ammo="Coiste Bodhar",
-        head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
+        head="Kasuga Kabuto +3",neck="Moonlight Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Nyame Gauntlets",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
         back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Nyame Sollerets"}
 
     sets.engaged.Trustssuckass={ammo="Coiste Bodhar",
-        head="Kasuga Kabuto +3",neck="Moonbeam Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
+        head="Kasuga Kabuto +3",neck="Moonlight Nodowa",ear1="Dedition Earring",ear2="Kasuga Earring +2",
         body="Kasuga Domaru +3",hands="Wakido Kote +4",ring1="Niqmaddu Ring",ring2="Chirich Ring +1",
         back=gear.stp_jse_back,waist="Sweordfaetels +1",legs="Kasuga Haidate +3",feet="Ryuo Sune-Ate +1"}
 
