@@ -150,7 +150,7 @@ function init_gear_sets()
 
     sets.precast.WS["Leg Sweep"]={ammo={name="Pemphredo Tathlum",priority=3},
     head={name="Sakpata's Helm",priority=91},neck={name="Null Loop",priority=50},ear1={name="Alabaster Earring",priority=100},ear2={name="Chev. Earring +1",priority=4},
-    body={name="Rev. Surcoat +4",priority=228},hands={name="Sakpata's Gauntlets",priority=92},ring1={name="Metamorph Ring +1",priority=5,}ring2={name="Murky Ring",priority=2},
+    body={name="Rev. Surcoat +4",priority=228},hands={name="Sakpata's Gauntlets",priority=92},ring1={name="Metamorph Ring +1",priority=5},ring2={name="Murky Ring",priority=2},
    back={name="Null Shawl",priority=7},waist={name="Null Belt",priority=5},legs={name="Sakpata's Cuisses",priority=114},feet={name="Rev. Leggings +4",priority=92}}
 	
 
