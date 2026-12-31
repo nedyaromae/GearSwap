@@ -168,7 +168,7 @@ function init_gear_sets()
 
 	sets.midcast.Stoneskin ={main="Gada",sub="Ammurapi Shield",ammo="Staunch Tathlum +1",
 		head="Null Masque",neck="Stone Gorget",ear1="Alabaster Earring",ear2="Earthcry Earring",
-		body="Telchine Chas.",hands="Ebers Mitts +2",ring1="Murky Ring",ring2="Defending Ring",
+		body="Telchine Chas.",hands="Ebers Mitts +3",ring1="Murky Ring",ring2="Defending Ring",
 		back=gear.fc_jse_back,waist="Siegel Sash",legs="Shedir Seraweels",feet="Theo. Duckbills +4"}
 
     sets.midcast.Haste= set_combine(sets.midcast['Enhancing Magic'].NoSkill,{})
@@ -187,12 +187,12 @@ function init_gear_sets()
 
 	sets.midcast.Regen = {main="Bolelabunga",sub="Ammurapi Shield",ammo="Staunch Tathlum +1",
 		head="Inyanga Tiara +2",neck="Loricate torque +1",ear1="Alabaster Earring",ear2="Ebers Earring +1",
-		body="Piety Bliaut +3",hands="Ebers Mitts +2",ring1="Murky Ring",ring2="Defending Ring",
+		body="Piety Bliaut +3",hands="Ebers Mitts +3",ring1="Murky Ring",ring2="Defending Ring",
 		back=gear.fc_jse_back,waist="Embla Sash",legs="Theo. Pant. +4",feet="Theo. Duckbills +4"}
 	
 	sets.midcast.BarElement = {main="Beneficus",sub="Ammurapi Shield",ammo="Staunch Tathlum +1",
 		head="Ebers Cap +3",neck="Loricate Torque +1",ear1="Alabaster Earring",ear2="Mimir Earring",
-		body="Ebers Bliaut +3",hands="Ebers Mitts +2",ring1="Murky Ring",ring2="Stikini Ring",
+		body="Ebers Bliaut +3",hands="Ebers Mitts +3",ring1="Murky Ring",ring2="Stikini Ring",
 		back=gear.fc_jse_back,waist="Embla Sash",legs="Piety Pantaln. +3",feet="Ebers Duckbills +3"}
 		
 	sets.midcast.Impact = {main="Bunzi's Rod",sub="Diamond Aspis",ammo="Pemphredo Tathlum",
@@ -254,7 +254,7 @@ function init_gear_sets()
 
 	sets.midcast['Dia II'] = {Main="Lorg Mor",sub="Archduke's Shield",ammo="Staunch Tathlum +1",
 		head="Null Masque",neck="Loricate Torque +1",ear1="Alabaster Earring",ear2="Ebers Earring +1",
-		body="Ebers Bliaut +3",hands="Ebers Mitts +2",ring1="Kishar Ring",ring2="Lebeche Ring",
+		body="Ebers Bliaut +3",hands="Ebers Mitts +3",ring1="Kishar Ring",ring2="Lebeche Ring",
 		back="Solemnity cape",waist="Obstinate Sash",legs="Ebers Pantaloons +3",feet="Ebers Duckbills +3"}
 
     sets.Refresh_Received = {waist="Gishdubar Sash"}
@@ -301,7 +301,7 @@ function init_gear_sets()
         back="Null Shawl",waist="Cetl Belt",legs="Nyame Flanchard",feet="Nyame Sollerets"}	
 
 		-- Buff sets: Gear that needs to be worn to actively enhance a current player buff.
-    sets.buff['Divine Caress'] = {hands="Ebers Mitts +2"}
+    sets.buff['Divine Caress'] = {hands="Ebers Mitts +3"}
 
 end
 
